@@ -1,5 +1,5 @@
 <!-- readme-banner:start -->
-  <img src="dist/devansh-life.svg?v=1796529697343" alt="Devansh Sayani — Game of Life" width="100%" />
+  <img src="dist/devansh-terminal.svg?v=1796562659590" alt="Devansh Sayani — Terminal build" width="100%" />
 <!-- readme-banner:end -->
 
 <h1 align="center">Hi, I'm Devansh Sayani 👋</h1>
